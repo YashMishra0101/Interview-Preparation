@@ -644,7 +644,7 @@ Since the new version, Vite 8, Vite uses a single bundler called Rolldown, which
 
 Oxc handles JavaScript, TypeScript, and JSX transformations in both development and production.
 
-Vite also provides HMR (Hot Module Replacement), which allows changes in your code to be applied quickly in the browser without a full page reload, making development faster and smoother.
+Vite also provides HMR (Hot Module Replacement), which applies code changes in the browser without a full page reload, preserving the app's state and making development faster.
 
 HMR is provided by Vite's development server/API, not by the bundler itself, such as Rolldown, esbuild, or Rollup.
 

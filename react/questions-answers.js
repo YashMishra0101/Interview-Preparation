@@ -33,8 +33,7 @@ useState is a React Hook that returns an array with two elements: the current st
 #3) Fragment Tag in React
 In React, a Fragment (<React.Fragment> or shorthand <> </>) lets us group multiple elements without adding an extra node to the DOM.
 Normally, React components must return a single root element, so we wrap everything in a <div id="root"> --here-- </id>. But that adds unnecessary DOM nodes. Fragments solve this by grouping elements invisibly.
-Fragments let us group elements without creating unnecessary DOM nodes. This keeps the DOM tree smaller, 
-cleaner and better for performance in big apps.
+Fragments let us group elements without creating unnecessary DOM nodes. This keeps the DOM tree smaller, cleaner and better for performance in big apps.
 
 Fragment का use हम तब करते हैं जब हमें कई JSX elements को एक साथ रखना हो, लेकिन DOM में कोई extra wrapper means We use a Fragment when we want to group multiple JSX elements without adding an extra DOM node.
 

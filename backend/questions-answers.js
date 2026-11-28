@@ -29,8 +29,6 @@ A middleware is a function that has access to the request object (req), the resp
 
 It can modify the request and response objects, execute code, end the request-response cycle, or call the next middleware in the stack using next().
 
-Middleware functions execute during the request-response lifecycle.
-
 ---More Professional 
 
 Middleware is a function that has access to the request object (req), the response object (res), and the next function in the application’s request-response cycle. It can run any code, modify req and res, end the cycle by sending a response, or pass control to the next middleware using next(). For example, an authentication middleware can verify a token and call next() if it’s valid, or return a 401 if not. If a middleware neither responds nor calls next(), the request will hang.
